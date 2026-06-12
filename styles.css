@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #8B6F47 0%, #D4A574 50%, #8B6F47 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    color: #2C1810;
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-family: 'Georgia', serif;
+}
+
+.subtitle {
+    color: #4A3728;
+    font-size: 1.1em;
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.monalisa-container {
+    display: flex;
+    justify-content: center;
+    perspective: 1000px;
+}
+
+.frame {
+    position: relative;
+    width: 320px;
+    height: 400px;
+    background: linear-gradient(135deg, #C19A6B 0%, #D4A76A 50%, #B8956A 100%);
+    border: 15px solid;
+    border-color: #8B6F47 #4A3728 #4A3728 #8B6F47;
+    box-shadow: 
+        inset 0 0 10px rgba(0, 0, 0, 0.3),
+        0 0 30px rgba(0, 0, 0, 0.5),
+        0 10px 30px rgba(0, 0, 0, 0.4);
+    background-color: #E8D5C4;
+    transform: scale(1);
+}
+
+.head {
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180px;
+    height: 240px;
+}
+
+.hair {
+    position: absolute;
+    top: -10px;
+    left: 0;
+    width: 100%;
+    height: 110px;
+    background: radial-gradient(ellipse 90px 50px at 50% 20%, #5D4037 0%, #4A2C2A 50%, #3E2723 100%);
+    border-radius: 50% 50% 40% 40%;
+    box-shadow: inset -5px -5px 10px rgba(0, 0, 0, 0.4);
+}
+
+.face {
+    position: relative;
+    width: 100%;
+    height: 140px;
+    background: linear-gradient(135deg, #F4A460 0%, #DEB887 50%, #D4A574 100%);
+    border-radius: 50% 50% 45% 45%;
+    margin-top: 30px;
+    box-shadow: 
+        inset -5px -5px 15px rgba(0, 0, 0, 0.2),
+        inset 5px 5px 15px rgba(255, 255, 255, 0.1);
+}
+
+.eye {
+    position: absolute;
+    width: 40px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50% 50% 45% 50%;
+    top: 35px;
+    overflow: hidden;
+    box-shadow: inset -2px -2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.eye-left {
+    left: 35px;
+}
+
+.eye-right {
+    right: 35px;
+}
+
+.eyeball {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(230, 230, 230, 0.95);
+}
+
+.pupil {
+    width: 18px;
+    height: 20px;
+    background: radial-gradient(circle at 40% 40%, #1a1a1a, #000000);
+    border-radius: 50%;
+    position: absolute;
+    box-shadow: 
+        inset -1px -1px 2px rgba(0, 0, 0, 0.5),
+        0 1px 2px rgba(255, 255, 255, 0.3);
+}
+
+.eyebrow {
+    position: absolute;
+    height: 5px;
+    background: #5D4037;
+    border-radius: 50%;
+    top: 30px;
+}
+
+.eyebrow-left {
+    left: 35px;
+    width: 40px;
+    transform: rotate(-20deg);
+}
+
+.eyebrow-right {
+    right: 35px;
+    width: 40px;
+    transform: rotate(20deg);
+}
+
+.nose {
+    position: absolute;
+    width: 15px;
+    height: 25px;
+    left: 50%;
+    top: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(90deg, transparent 0%, #CD9B6D 50%, transparent 100%);
+    border-radius: 50% 50% 40% 40%;
+}
+
+.mouth {
+    position: absolute;
+    width: 50px;
+    height: 20px;
+    left: 50%;
+    top: 75px;
+    transform: translateX(-50%);
+    border: 2px solid #8B4513;
+    border-top: 2px solid rgba(139, 69, 19, 0.3);
+    border-radius: 0 0 50px 50%;
+    background: linear-gradient(180deg, rgba(210, 105, 30, 0.2) 0%, rgba(139, 69, 19, 0.3) 100%);
+}
+
+.body {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 160px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #3a3a3a 50%, #1a1a1a 100%);
+    border-radius: 0 0 10px 10px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+    
+    .subtitle {
+        font-size: 1em;
+    }
+    
+    .frame {
+        width: 250px;
+        height: 320px;
+    }
+    
+    .head {
+        width: 140px;
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5em;
+    }
+    
+    .frame {
+        width: 200px;
+        height: 260px;
+    }
+    
+    .head {
+        width: 110px;
+        height: 140px;
+    }
+}
